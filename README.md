@@ -1,4 +1,4 @@
-# LEMP Installer (Non-Ansible, Cross Distro)
+# LEMP Installer
 
 Script Bash untuk setup VPS fresh:
 - Nginx
